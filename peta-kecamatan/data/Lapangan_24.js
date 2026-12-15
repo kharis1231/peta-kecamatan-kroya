@@ -1,0 +1,1 @@
+var json_Lapangan_24 = {"type":"FeatureCollection","name":"Lapangan_24","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Name":"Lapangan Voly JANKAR"},"geometry":{"type":"Point","coordinates":[109.206695433883226,-7.627108139671427]}}]}
